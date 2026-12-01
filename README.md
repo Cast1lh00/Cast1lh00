@@ -38,12 +38,17 @@ Sou **Hades Castilho**, dev web. Trabalho com JavaScript e TypeScript, construin
 <!-- ═══════════ PROJETOS ═══════════ -->
 ## `> projetos`
 
+<!-- ═══════════ PROJETOS ═══════════ -->
+## `> projetos`
+
 <a href="https://github.com/Cast1lh00/Site-para-condominios-residenciais">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Cast1lh00&repo=Site-para-condominios-residenciais&bg_color=0d0d0d&title_color=A855F7&text_color=d4d4d8&icon_color=8B5CF6&border_color=2a2a2a&cache_seconds=0" alt="Site para Condomínios Residenciais" />
+  <img align="top" width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Cast1lh00&repo=Site-para-condominios-residenciais&description_lines_count=2&bg_color=0d0d0d&title_color=A855F7&text_color=d4d4d8&icon_color=8B5CF6&border_color=2a2a2a&cache_seconds=0" alt="Site para Condomínios Residenciais" />
+</a>
+<a href="https://github.com/Cast1lh00/Blinks">
+  <img align="top" width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=Cast1lh00&repo=Blinks&description_lines_count=2&bg_color=0d0d0d&title_color=A855F7&text_color=d4d4d8&icon_color=8B5CF6&border_color=2a2a2a&cache_seconds=0" alt="Blinks" />
 </a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=1&color=8B5CF6" alt="" />
-
 <!-- ═══════════ ESTATÍSTICAS ═══════════ -->
 ## `> estatisticas`
 
