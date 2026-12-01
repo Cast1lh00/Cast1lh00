@@ -5,7 +5,7 @@
 
 <!-- ═══════════ TYPING ═══════════ -->
 <a href="https://github.com/Cast1lh00">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=520&height=40&lines=Dev+Web;JavaScript+%C2%B7+TypeScript;React.js+%C2%B7+Node.js;Da+interface+ao+servidor" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=520&height=40&lines=Dev+Web;JavaScript+%C2%B7+TypeScript;React.js+%C2%B7+Node.js;Java+%C2%B7+Spring+Boot;Python;Da+interface+ao+servidor" alt="Typing animation" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 <!-- ═══════════ SOBRE MIM ═══════════ -->
 ## `> sobre_mim`
 
-Sou **Hades Castilho**, dev web. Trabalho com JavaScript e TypeScript, construindo interfaces com React.js e servidores com Node.js.
+Sou **Hades Castilho**, dev web. Trabalho com JavaScript e TypeScript, construindo interfaces com React.js e servidores com Node.js. Também desenvolvo back-end com Java e Spring Boot e uso Python.
 
 <!-- Adicione aqui mais sobre você: o que está estudando, no que está trabalhando, o que curte fazer, etc. -->
 
@@ -30,13 +30,10 @@ Sou **Hades Castilho**, dev web. Trabalho com JavaScript e TypeScript, construin
 ## `> tecnologias`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,html,css&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,html,css,java,spring,py&theme=dark" alt="Tecnologias" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=1&color=8B5CF6" alt="" />
-
-<!-- ═══════════ PROJETOS ═══════════ -->
-## `> projetos`
 
 <!-- ═══════════ PROJETOS ═══════════ -->
 ## `> projetos`
@@ -49,6 +46,7 @@ Sou **Hades Castilho**, dev web. Trabalho com JavaScript e TypeScript, construin
 </a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=1&color=8B5CF6" alt="" />
+
 <!-- ═══════════ ESTATÍSTICAS ═══════════ -->
 ## `> estatisticas`
 
